@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Lawyers</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>LexTrack Portal</h2>
+        <p>Adin Ahmed</p>
+        <hr>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="search_lawyer.html" class="active-link">Lawyers</a>
+		<a href="submit_detail.html"> Submit Details</a>
+		<a href="manage_profile.html"> Manage Profile</a>
+        <a href="login.html" class="logout-link">Logout</a>
+    </div>
+
+    <div class="main-container">
+        <div class="header">
+            <h1>Lawyers</h1>
+            <p>Find, hire, or book an appointment with verified legal experts</p>
+        </div>
+
+        <div id="searchLawyersSection">
+            <h2>Available Lawyers</h2>
+            <div class="lawyer-cards">
+                <form>
+                    <h3>Barrister A.M. Mahbub Uddin</h3>
+                    <p>Experience:Practising in the High Court and Supreme Court of Bangladesh with over 25 years of experience. Known for handling over 40 reported landmark Supreme Court cases and advising clients on white-collar crime disputes.</p>
+                    <br>
+                    <button type="button" onclick="checkProfile('Barrister A.M. Mahbub Uddin', 'Criminal Law', '25 Years', '4.9/5')">Check Profile</button>
+                    <button type="button" onclick="hireLawyer('Barrister A.M. Mahbub Uddin')">Hire</button>
+					<br><br>
+                    <button type="button" onclick="bookLawyer('Barrister A.M. Mahbub Uddin')">Book</button>
+                    <button type="button" onclick="showReviews('Barrister A.M. Mahbub Uddin')">Reviews</button>
+					
+                </form>
+                <form>
+                    <h3>Adv.Tanjib-ul Alam</h3>
+                    <p>Experience: Practising before the Supreme Court of Bangladesh since 1999 and called to the Bar at Lincoln's Inn, he specializes in banking, project finance, telecommunications, energy, and arbitration.</p>
+                    <br>
+                    <button type="button" onclick="checkProfile('Adv.Tanjib-ul Alam', 'Corporate Law', '11 Years', '4.8/5')">Check Profile</button>
+                    <button type="button" onclick="hireLawyer('Adv.Tanjib-ul Alam')">Hire</button>
+					<br><br>
+                    <button type="button" onclick="bookLawyer('Adv.Tanjib-ul Alam')">Book</button>
+                    <button type="button" onclick="showReviews('Adv.Tanjib-ul Alam')">Reviews</button>
+                </form>
+				<form>
+                    <h3>Adv. Mrs.Salma Sultanah</h3>
+                    <p>Experience: Practicing as an Advocate of the Supreme Court of Bangladesh and a Partner at The Justice Corner in Dhaka, 20+ years of experience.</p>
+                    <br>
+                    <button type="button" onclick="checkProfile('Adv. Mrs.Salma Sultanah', 'Civil Law', '20 Years', '4.8/5')">Check Profile</button>
+                    <button type="button" onclick="hireLawyer('Adv. Mrs.Salma Sultanah')">Hire</button>
+					<br><br>
+                    <button type="button" onclick="bookLawyer('Adv. Mrs.Salma Sultanah')">Book</button>
+                    <button type="button" onclick="showReviews('Adv. Mrs.Salma Sultanah')">Reviews</button>
+                </form>
+            </div>
+			<br>
+	        <div id="output2"></div>
+        </div>
+    </div>
+    <form id="reviewModal1" class="modal-overlay">
+        <fieldset class="modal-box">
+            <button type="button" class="close-btn" onclick="closeReviewModal('reviewModal1')">X</button>
+            <h1>Lawyer Reviews</h1>
+			<h3>Reviews-Barrister A.M. Mahbub Uddin</h3>
+            <h2>Musrat Zahan</h2>
+            <p>Rating: 5/5 (Excellent) — Very helpful and clear legal guidance.</p>
+            <h2>Adin Ahmed</h2>
+            <p>Rating: 4/5 (Very Good) — Clear advice and timely updates on the case.</p>
+            <span id="reviews1"></span>
+            <hr>
+            <label>Rating</label><br>
+            <select id="rating1" name="ratingSelect">
+                <option value="5">Excellent</option>
+                <option value="4">Very Good</option>
+                <option value="3">Average</option>
+                <option value="2">Poor</option>
+                <option value="1">Terrible</option>
+            </select>
+            <br><br>
+            <label>REVIEW COMMENT</label><br>
+            <textarea  name="reviewComment" id="comment1" rows="3"></textarea>
+            <br><br>
+            <button type="button" onclick="submitReview1()">Submit Review</button>
+        </fieldset>
+    </form>
+    <form id="reviewModal2" class="modal-overlay">
+        <fieldset class="modal-box">
+            <button type="button" class="close-btn" onclick="closeReviewModal('reviewModal2')">X</button>
+            <h1>Lawyer Reviews</h1>
+			<h3>Reviews - Adv. Tanjib-ul Alam</h3>
+			<form>
+			    <h2>Fahim Shahriar</h2>
+                <p>Rating: 5/5 (Excellent) — Strong corporate and arbitration experience.</p>
+            </form>
+            <span id="reviews2"></span>
+            <hr>
+            <label>Rating</label><br>
+            <select id="rating2" name="ratingSelect">
+                <option value="5">Excellent</option>
+                <option value="4">Very Good</option>
+                <option value="3">Average</option>
+                <option value="2">Poor</option>
+                <option value="1">Terrible</option>
+            </select>
+            <br><br>
+            <label>REVIEW COMMENT</label><br>
+            <textarea name="reviewComment" id="comment2" rows="3"></textarea>
+            <br><br>
+            <button type="button" onclick="submitReview2()">Submit Review</button>
+        </fieldset>
+    </form>
+    <form id="reviewModal3" class="modal-overlay">
+        <fieldset class="modal-box">
+            <button type="button" class="close-btn" onclick="closeReviewModal('reviewModal3')">X</button>
+            <h1>Lawyer Reviews</h1>
+			<h3>Reviews - Adv. Mrs. Salma Sultanah</h3>
+            <form>
+                <h2> Fazle Alahi Sayem</h2>
+                <p>Rating: 5/5 (Excellent) — Patient, professional, and solved our civil dispute smoothly.</p>
+            </form>
+            <span id="reviews3"></span>
+            <hr>
+            <label>Rating</label><br>
+            <select id="rating3" name="ratingSelect">
+                <option value="5">Excellent</option>
+                <option value="4">Very Good</option>
+                <option value="3">Average</option>
+                <option value="2">Poor</option>
+                <option value="1">Terrible</option>
+            </select>
+            <br><br>
+            <label>REVIEW COMMENT</label><br>
+            <textarea name="reviewComment" id="comment3" rows="3"></textarea>
+            <br><br>
+            <button type="button" onclick="submitReview3()">Submit Review</button>
+        </fieldset>
+    </form>
+    <script src="script2.js"></script>
+</body>
+</html>
+
+  

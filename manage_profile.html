@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Details</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>LexTrack Portal</h2>
+        <p>Adin Ahmed</p>
+        <hr>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="search_lawyer.html">Lawyers</a>
+        <a href="submit_detail.html">Submit Details</a>
+		<a href="manage_profile.html" class="active-link"> Manage Profile</a>
+        <a href="login.html" class="logout-link">Logout</a>
+    </div>
+
+    <div class="main-container">
+        <div class="header">
+            <h1>Manage Profile</h1>
+            <p>View and update your client account details.</p>
+        </div>
+		<form id="profileDetailsForm">
+		<div class="form-row">
+                <div>
+                    <label for="fullName">FULL NAME</label>
+                    <input type="text"name="fullName" id="fullName">
+                </div><br>
+
+                <div>
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input type="text" name="email" id="email">
+                </div><br>
+            </div>
+
+            <div class="form-row">
+                <div>
+                    <label for="phone">PHONE NUMBER</label>
+                    <input type="text" name="phone" id="phone">
+                </div><br>
+
+                <div>
+                    <label for="nid">NID NO.</label>
+                    <input type="text" name="nid" id="nid">
+                </div><br>
+            </div>
+
+            <div>
+                <label for="address">ADDRESS</label>
+                <textarea name="address" id="address"></textarea>
+            </div><br>
+
+            <div>
+                <button type="button" onclick="saveProfileChanges()">Save Profile Changes</button>
+                <button type="reset">Clear</button>
+            </div>
+        </form>
+
+        <br>
+        <div id="output4"></div>
+    </div>
+
+    <script src="script4.js"></script>
+</body>
+</html>

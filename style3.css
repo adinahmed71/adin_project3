@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: gainsboro;
+}
+.sidebar {
+    width: 240px;
+    background-color: midnightblue;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-top: 0;
+    color: lightskyblue;
+}
+
+.sidebar p {
+    font-size: 13px; 
+    color: darkgray;
+}
+
+.sidebar hr{
+    border-color:dimgray;
+}
+
+.sidebar a {
+    display: block;
+    color: silver;
+    text-decoration: none;
+    padding: 10px 0;
+    border-bottom: 1px solid dimgray;
+}
+
+.sidebar a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+.logout-link {
+    color: salmon !important;
+}
+
+
+.main-container {
+    margin-left: 240px;
+    padding: 30px;
+    width: auto;
+    box-sizing: border-box;
+    background-color: white;
+    min-height: 100vh;
+}
+
+.header {
+    margin-bottom: 20px;
+    border-bottom: 2px solid lightgray;
+    padding-bottom: 10px;
+}
+
+.header h1 {
+    margin: 0 0 5px 0;
+    color: darkslategray;
+}
+
+.header p {
+    margin: 0;
+    color: dimgray;
+}
+.lawyer-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+#caseDetailsForm {
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 14px;
+    padding: 24px;
+    max-width: 760px;
+}
+
+.form-row {
+    margin-bottom: 10px;
+}
+
+.form-row div {
+    display: inline-block;
+    width: 344px;
+    vertical-align: top;
+	margin-bottom: 18px;
+}
+
+#caseDetailsForm label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: darkslategray;
+    margin-bottom: 6px;
+}
+
+#caseDetailsForm input[type="text"],
+#caseDetailsForm select,
+#caseDetailsForm textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid silver;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+}
+
+#caseDetailsForm input[type="text"],
+#caseDetailsForm select,
+#caseDetailsForm textarea {
+    outline: none;
+    border-color: royalblue;
+}
+
+#caseDetailsForm button[type="button"] {
+    background: royalblue;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#caseDetailsForm button[type="reset"] {
+    background: whitesmoke;
+    color: darkslategray;
+    border: 1px solid silver;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 8px;
+}

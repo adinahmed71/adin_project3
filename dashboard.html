@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Client Dashboard</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>LexTrack Portal</h2>
+        <p> Adin Ahmed</p>
+        <hr>
+        <a href="#dashboardSection" class="active-link">Dashboard</a>
+		<a href="search_lawyer.html">Lawyers</a>
+		<a href="submit_detail.html"> Submit Details</a>
+		<a href="manage_profile.html"> Manage Profile</a>
+        <a href="login.html" class="logout-link" onclick="logout(); return false;">Logout</a>
+    </div>
+	
+    <div class="main-container">
+
+        <div class="header">
+            <h1>Client Dashboard</h1>
+            <p>Welcome back, Adin Ahmed</p>
+        </div>
+        <div id="dashboardSection">
+            <h2>Dashboard Overview</h2>
+            <div class="dashboard-cards">
+                <form>
+                    <h3>ACTIVE CASES</h3>
+                    <p>2</p>
+                </form>
+                <form>
+                    <h3>HIRED LAWYERS</h3>
+                    <p>2</p>
+                </form>
+                <form>
+                    <h3>UPCOMING HEARING</h3>
+                    <p>Nov 15, 2026</p>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

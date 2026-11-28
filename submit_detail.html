@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Details</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>LexTrack Portal</h2>
+        <p>Adin Ahmed</p>
+        <hr>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="search_lawyer.html">Lawyers</a>
+        <a href="submit_detail.html" class="active-link">Submit Details</a>
+		<a href="manage_profile.html"> Manage Profile</a>
+        <a href="login.html" class="logout-link">Logout</a>
+    </div>
+
+    <div class="main-container">
+        <div class="header">
+            <h1>Submit New Case Details</h1>
+            <p>Provide legal case details and upload initial documents for lawyer evaluation.</p>
+        </div>
+
+        <form id="caseDetailsForm">
+            <div class="form-row">
+                <div>
+                    <label for="caseCategory">CASE CATEGORY </label>
+                    <select name="caseCategory" id="caseCategory">
+                        <option value="" selected disabled>Select Category</option>
+                        <option value="Criminal Law">Criminal Law</option>
+                        <option value="Corporate Law">Corporate Law</option>
+                        <option value="Civil & Property Law">Civil & Property Law</option>
+                    </select>
+					<br>
+                </div><br>
+
+                <div>
+                    <label for="preferredLawyer">PREFERRED LAWYER</label>
+                    <select name="preferredLawyer" id="preferredLawyer">
+                        <option value="Auto-Assign Best Match" selected>Auto-Assign Best Match</option>
+                        <option value="Barrister A.M. Mahbub Uddin">Barrister A.M. Mahbub Uddin</option>
+                        <option value="Adv.Tanjib-ul Alam">Adv.Tanjib-ul Alam</option>
+						<option value="Adv.Mrs.Salma Sultanah">Adv.Mrs.Salma Sultanah</option>
+                    </select>
+                </div><br>
+            </div>
+
+            <div>
+                <label for="Title">CASE TITLE</label>
+                <input type="text" name="Title" id="Title"required>
+            </div><br>
+
+            <div>
+                <label for="opposingParty">OPPOSING PARTY NAME / ORGANIZATION</label>
+                <input type="text" name="opposingParty" id="opposingParty">
+            </div><br>
+
+            <div>
+                <label for="Description">DETAILED CASE DESCRIPTION</label>
+                <textarea name="Description" id="Description"required></textarea>
+            </div><br>
+
+            <div>
+                <label for="Document">UPLOAD INITIAL DOCUMENT (OPTIONAL)</label>
+                <input type="file" name="Document" id="Document">
+            </div><br>
+
+            <div>
+                <button type="button" onclick="submitCaseDetails()">Submit Case Details</button>
+                <button type="reset">Clear</button>
+            </div>
+        </form>
+
+        <br>
+        <div id="output3"></div>
+    </div>
+
+    <script src="script3.js"></script>
+</body>
+</html>
